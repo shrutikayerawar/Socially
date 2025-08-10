@@ -1,0 +1,140 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #fff;
+  color: #333;
+  overflow-x: hidden;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: white;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #ff4fa3;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.logo-icon {
+  font-size: 1.5rem;
+}
+
+nav a {
+  margin-right: 20px;
+  text-decoration: none;
+  color: #444;
+  font-weight: 500;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #ff4fa3;
+}
+
+.nav-buttons a {
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.login-btn {
+  color: #444;
+}
+
+.download-btn {
+  background-color: #ff4fa3;
+  color: white;
+}
+
+.download-btn:hover {
+  background-color: #ff2a87;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 8%;
+  min-height: 90vh;
+  background: linear-gradient(to right, #fff 50%, #fbe3f0 50%);
+}
+
+.hero-text {
+  flex: 1;
+  animation: fadeInLeft 1s ease-in-out;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.hero-text h1 span {
+  color: #ff4fa3;
+}
+
+.hero-text p {
+  margin: 15px 0;
+  color: #666;
+  max-width: 400px;
+}
+
+.cta-btn {
+  display: inline-block;
+  background-color: #ff4fa3;
+  color: white;
+  padding: 12px 28px;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.cta-btn:hover {
+  background-color: #ff2a87;
+  transform: scale(1.05);
+}
+
+/* Hero Image */
+.hero-image {
+  flex: 1;
+  text-align: right;
+  animation: fadeInRight 1s ease-in-out;
+}
+.hero-image img {
+  max-width: 400px;
+  transition: transform 0.5s ease;
+}
+.hero-image img:hover {
+  transform: scale(1.05) rotate(2deg);
+}
+
+/* Animations */
+@keyframes fadeInLeft {
+  from { opacity: 0; transform: translateX(-50px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes fadeInRight {
+  from { opacity: 0; transform: translateX(50px); }
+  to { opacity: 1; transform: translateX(0); }
+}
